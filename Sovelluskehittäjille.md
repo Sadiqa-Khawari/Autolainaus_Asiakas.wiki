@@ -30,7 +30,7 @@ Sovellus käyttää PySide6:n kirjastoja käyttöliittymän tuottamiseen. Tietok
 ## Toimenpiteet repositorion kloonamisen jälkeen
 kun repositoria on kloonattu tai siitä on luotu fork, tehdään ohjelmointiympäristön vaatimat asetukset. Sovellus on kirjoitettu `Python 3.12.3 `-versionlla. Sitä varten luodaan virtuaaliympäristö komennolla `python -m venv venv`. Jos koneessa on asennettuna oikea python versio, riittää, että virtuaaliympäristö aktivoidaan komennolla `/Activate.ps1` hakemistossa `venv\scripts`. Jos koneessa on useamipia python-versioita virtuaaliympäristö luodaan komennolla `py -3.12 -m venv venv`. Virtuaali ympäristön aktivoinnin jälkeen on syytä varmistaa tilariviltä, etä Visual Studio Code on ottanut tämän tulkin käyttöön .  Jos aktivointi ei onnistu puuttuvien oikeuksien takia, suorita pääkäyttäjänä **Powershell**-komento `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned`, joka mahdollistaa paikallisesti tallennettujen PowerShell-skriptien suorittamisen.
 
-
+Kun virtuaaliympäristö on luotu ja otettu käyttään asennetaan tarvittavat kirjastot komennoll pip install -r requirements.txt`
 
 
 
